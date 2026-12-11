@@ -3,5 +3,7 @@ def add(num):
     for i in num:
         total+=i
     return total 
-num=list(map(int,input("Enter numbers into list: ").split()))
-print(add(num))
+
+if __name__ == "__main__":
+    num=list(map(int,input("Enter numbers into list: ").split()))
+    print(add(num))
